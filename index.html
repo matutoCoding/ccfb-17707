@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>真皮验皮与智能排料系统</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">皮</span>
+          <div>
+            <div class="brand-title">真皮排料系统</div>
+            <div class="brand-sub">Leather Nesting</div>
+          </div>
+        </div>
+        <nav id="nav"></nav>
+        <div class="sidebar-foot">
+          <div id="db-status" class="db-status">IndexedDB 就绪</div>
+          <button id="btn-seed" class="btn btn-ghost btn-block">载入演示数据（10 皮 + 沙发裁片）</button>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <h1 id="page-title">皮料入库</h1>
+          <div id="topbar-extra"></div>
+        </header>
+        <section id="page" class="page"></section>
+      </main>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

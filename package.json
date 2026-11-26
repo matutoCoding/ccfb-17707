@@ -1,0 +1,20 @@
+{
+  "name": "leather-nest-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "浏览器端真皮验皮与裁片排料系统 (TypeScript + WebGL2 + Web Worker + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "bench": "vitest run bench.test.ts -t benchmark --reporter=verbose"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  }
+}
